@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Jade's Cookie Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <nav class="quick-links" aria-label="Page shortcuts">
+  <a href="#recipe">Recipe</a>
+  <a href="#baking-tips">Baking Tips</a>
+  <a href="#cookie-dashboard">Cookie Chart</a>
+  <a href="webapp.html">Cookie Batch Lab</a>
+  <a href="index.html">Professional Site</a>
+</nav>
+  <div>
+    <h1>Jade's Cookie Kitchen</h1>
+    <img src="assets/img/cookie-profile-photo.png" alt="A woman holding a plate of colorful cookies">
+    <p>A cozy corner for cookie recipes, baking tips, and sweet experiments!</p>
+  </div>
+
+  <div>
+    <h2>Cookie-Baking Basics</h2>
+    <p>Never trust a recipe that says 12 cookies. That's 12 cookies before quality testing.</p>
+  </div>
+
+ <div id="recipe">
+  <h2>The Usual Suspect Recipe</h2>
+
+  <p>
+  Recipe adapted from
+  <a href="https://lifestyleofafoodie.com/crumbl-chocolate-chip-cookies/"> Crumbl Chocolate Chip Cookies (Copycat Recipe - Thick, Soft & Chewy) at Lifstyle of a Foodie</a>.
+</p>
+
+<ol>
+  <li>Gather the ingredients:
+    <ul>
+     <li>1½ sticks unsalted butter and ¼ cup shortening</li>
+<li>1 cup brown sugar and ½ cup granulated sugar</li>
+<li>2 large eggs and 1 tablespoon vanilla extract</li>
+<li>3 cups all-purpose flour and ⅓ cup cornstarch</li>
+<li>¾ teaspoon baking soda and ½ teaspoon salt</li>
+<li>1¼ cups milk chocolate chips</li>
+    </ul>
+  </li>
+  <li>Heat the oven to 375°F. Line a baking sheet with parchment paper.</li>
+  <li>Beat the butter, shortening, and both sugars until creamy. Mix in the eggs and vanilla.</li>
+  <li>Combine the flour, cornstarch, baking soda, and salt. Add them to the wet ingredients and mix just until combined, then fold in the chocolate chips.</li>
+  <li>Use a ¼-cup measure to portion 12 dough balls. Split each one in half, press the halves back together with the rough edges facing up, and freeze for 15 minutes.</li>
+  <li>Bake for 13–15 minutes, until the cookies are lightly golden but still soft in the center.</li>
+  <li>While the cookies are hot, gently shape their edges with a large round cookie cutter. Add a few extra chocolate chips, then let them cool on the baking sheet for 20 minutes.</li>
+</ol>
+</div>
+
+<div id="baking-tips">
+  <h2>Baking Tips</h2>
+  <p>When in doubt, add chocolate chips. There is no such thing as too many!</p>
+
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/O5sGmP2iakw?si=dxd1Ow5x33l5Ujnz"
+    title="Cookie baking tutorial"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+<div>
+ <h2 id="cookie-dashboard">Interactive Tableau: Crumbl vs. Insomnia Cookies</h2>
+<div class="tableauPlaceholder" id="viz1797560832265" style="position: relative">
+  <noscript>
+    <a href="#">
+      <img
+        alt="Crumbl vs. Insomnia Cookies dashboard"
+        src="https://public.tableau.com/static/images/Cr/Crumblvs_InsomniaCookies/Dashboard1/1_rss.png"
+        style="border: none"
+      >
+    </a>
+  </noscript>
+
+  <object class="tableauViz" style="display: none;">
+    <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+    <param name="embed_code_version" value="3">
+    <param name="site_root" value="">
+    <param name="name" value="Crumblvs_InsomniaCookies%2FDashboard1">
+    <param name="tabs" value="no">
+    <param name="toolbar" value="yes">
+    <param name="static_image" value="https://public.tableau.com/static/images/Cr/Crumblvs_InsomniaCookies/Dashboard1/1.png">
+    <param name="animate_transition" value="yes">
+    <param name="display_static_image" value="yes">
+    <param name="display_spinner" value="yes">
+    <param name="display_overlay" value="yes">
+    <param name="display_count" value="yes">
+    <param name="language" value="en-US">
+  </object>
+</div>
+</div>
+<script type="text/javascript">
+  var divElement = document.getElementById("viz1797560832265");
+  var vizElement = divElement.getElementsByTagName("object")[0];
+
+  if (divElement.offsetWidth > 800) {
+    vizElement.style.width = "100%";
+    vizElement.style.height = "1227px";
+  } else if (divElement.offsetWidth > 500) {
+    vizElement.style.width = "100%";
+    vizElement.style.height = "1227px";
+  } else {
+    vizElement.style.width = "100%";
+    vizElement.style.height = "1277px";
+  }
+
+  var scriptElement = document.createElement("script");
+  scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+  vizElement.parentNode.insertBefore(scriptElement, vizElement);
+</script>
+</body>
+</html>
